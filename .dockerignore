@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/publish/
+dashboard/node_modules
+dashboard/dist
+**/appsettings.json
+**/appsettings.*.json
+!**/appsettings.example.json
+.git
+prototypes
+research
